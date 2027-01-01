@@ -29,12 +29,10 @@
     "vue-loader": "^15.11.1",
     "vue-template-compiler": "^2.7.16",
     "webpack": "^5.114.5",
-    "webpack-cli": "^7.3.4",
-    "webpack-dev-server": "^5.2.6"
+    "webpack-cli": "^8.0.0",
+    "webpack-dev-server": "^6.5.0"
   },
   "resolutions": {
-    "braces": "^3.0.3",
-    "websocket-driver": "^0.8.3",
     "vue/@vue/compiler-sfc/postcss": "^8.5.23"
   }
 }
